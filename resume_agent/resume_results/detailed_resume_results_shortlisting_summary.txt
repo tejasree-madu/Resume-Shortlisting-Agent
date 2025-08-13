@@ -1,0 +1,46 @@
+SHORTLISTING SUMMARY REPORT
+==================================================
+
+Analysis Date: 2025-08-05 15:12:43
+Total Candidates: 7
+Shortlisted: 3
+Rejected: 4
+Shortlisting Rate: 42.9%
+
+🏆 SHORTLISTED CANDIDATES:
+------------------------------
+1. Priya Ramesh Phone
+   Score: 84.17%
+   Email: priya.ramesh.dev@gmail.com
+   Phone: +91-98765-43210
+   Experience: 5 years
+   Skills: express, java, react, go, docker...
+
+2. John Smith
+   Score: 83.21%
+   Email: john.smith@email.com
+   Phone: (555) 123-4567
+   Experience: 5 years
+   Skills: java, react, javascript, python, html...
+
+3. Aarav Mehta Phone
+   Score: 81.43%
+   Email: aarav.mehta99@gmail.com
+   Phone: +91-91234-56789
+   Experience: 4444 years
+   Skills: c++, java, express, react, go...
+
+❌ REJECTED CANDIDATES:
+------------------------------
+1. Jane Smith Phone - Score: 69.29%
+   Reason: Score below 80% threshold
+
+2. John Doe Phone - Score: 53.93%
+   Reason: Score below 80% threshold
+
+3. Alex Turner Phone - Score: 37.38%
+   Reason: Score below 80% threshold
+
+4. Priya Sharma Phone - Score: 32.74%
+   Reason: Score below 80% threshold
+
